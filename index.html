@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonjun JEON - Personal Website</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Container & Sections */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 20px 40px;
+        }
+
+        section {
+            margin-bottom: 60px;
+            scroll-margin-top: 80px;
+        }
+
+        h1, h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Cards & Lists */
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        .item-title {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+
+        .item-subtitle {
+            font-weight: 600;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+
+        .item-meta {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        /* Hero / Aside */
+        aside {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            color: #2c3e50;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                padding: 10px;
+            }
+            nav a {
+                margin: 5px 10px;
+                font-size: 0.8rem;
+            }
+            aside {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#awards">Awards</a>
+        <a href="#skills">Skills</a>
+        <a href="#organizations">Organizations</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        
+        <header>
+            <h1 style="text-align: center; margin-bottom: 30px; font-size: 2.5rem;">Personal Website</h1>
+            <aside>
+                <p>🎨 Hello ! I'm Wonjun JEON, a highly motivated student at Seoul National University’s School of Transdisciplinary Innovations living in Seoul.</p>
+                <p>I am eager to take on new challenges and pursue continuous growth. Guided by core values of growth, respect, and open-mindedness, I approach new domains with curiosity and confidence. With a deep commitment to learning, I strive to leverage these values to their utmost through strong problem solving skills and effective communication. By continually expanding my skills and competencies, I aim to contribute meaningfully to real-world challenges.</p>
+                <p>I’m particularly interested in Climate Change, Space, and Biotechnology. By leading innovations in these domains, I aspire to make a long-lasting, positive impact on humanity.</p>
+            </aside>
+        </header>
+
+        <section id="about">
+            <h2>🌈 About Me</h2>
+            <div class="card">
+                <p>I'm a creative thinker, problem solver, and avid learner, always exploring new domains and technologies. You can often find me imagining and planning projects and seeking challenges that’ll help me grow into a thoughtful researcher, open communicator, and innovative entrepreneur - starting with initiatives in my surrounding community.</p>
+                <p>The most impactful solutions are often found where disciplines meet, and it is at the intersection of natural science, machine learning, and global entrepreneurship that I find purpose. As an undergraduate in the School of Transdisciplinary Innovations, I‘m driven by my desire to help build a sustainable world. I aim to create innovative breakthroughs that tackle long-standing challenges and translate them into practical and meaningful solutions.</p>
+                <p>From studying the awe-inspiring beauty of nature at atomic level through machine learning to exploring the dynamics of global cooperation and ecosystems across energy, space, and biotechnology, I constantly push for growth with optimism and integrity. I seek to amplify my impact and capability with the guidance of multicultural insights and solid self-directed learning. My passion for connecting sincerely with people from diverse cultures and for learning new things makes me excited of the world that we can create together. I’m committed to helping build a resilient and sustainable future where we make purpose-led and responsible actions driven by constructive competition and international cooperation. Leading towards a healthier and happier society.</p>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>🎓 Education</h2>
+            
+            <div class="card">
+                <div class="item-title">Major in Sustainable Technology - Seoul National University</div>
+                <div class="item-meta">Mar 2024 - Present</div>
+                <p>School of Transdisciplinary Innovations <br><a href="https://snuti.snu.ac.kr/sustainable-technology/" target="_blank">https://snuti.snu.ac.kr/sustainable-technology/</a></p>
+                <p>GPA: 4.00 / 4.30</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Double major in Chemistry and Innovative Pharmaceutical Sciences - Seoul National University</div>
+                <div class="item-meta">Sep 2025 - Present</div>
+                <p>Department of Chemistry <br><a href="https://chem.snu.ac.kr/" target="_blank">https://chem.snu.ac.kr/</a></p>
+                <p>Innovative Pharmaceutical Sciences Major, School of Transdisciplinary Innovations <br><a href="https://snuti.snu.ac.kr/innovative-new-drug/" target="_blank">https://snuti.snu.ac.kr/innovative-new-drug/</a></p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Joint Major in Venture Management - Seoul National University College of Business Administration</div>
+                <div class="item-meta">Mar 2026 - Present</div>
+                <p>Venture Management, College of Business Administration <br><a href="https://ect.snu.ac.kr/venture/introduction" target="_blank">https://ect.snu.ac.kr/venture/introduction</a></p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Posung High School, Seoul</div>
+                <div class="item-meta">Mar 2021 - Feb 2024</div>
+                <p>Graduated February 2024</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>🚀 Projects</h2>
+            <p>Through leading diverse projects across disciplines, I have developed strong communication and project management skills. I consistently take on challenges with creativity and determination, aligning my work with values of openness, innovation, and impact.</p>
+            
+            <div class="card">
+                <div class="item-title">SNUTI log (Archiving and Sharing Project)</div>
+                <div class="item-subtitle">Director</div>
+                <div class="item-meta">Dec 2025 – Present</div>
+                <p>Organized with the motive of enhancing the synergy between faculties and students inside SNUTI and more. To be continued…</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">SNUTI after Silicon Valley Program</div>
+                <div class="item-subtitle">Challenge Lead</div>
+                <div class="item-meta">July 2025 – Mar 2026</div>
+                <p>Co-organized a peer-led project following participation in the “SNUTI to Silicon Valley Program”. We practise small but meaningful challenges that we set for ourselves to achieve growth in everyday life. Eventually realizing the message of “Inspiration to Practice”.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Silicon Valley Mentorship & Archive Application Development</div>
+                <div class="item-subtitle">Software Developer</div>
+                <div class="item-meta">Mar 2025 – Feb 2026</div>
+                <p>Developing a platform that connects students in Korea with mentors in Silicon Valley while also providing an archive of lectures from the School of Transdisciplinary Innovations. By improving accessibility to academic content, the platform fosters a more open and interdisciplinary academic ecosystem between Korea and California.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">International exchange program between Korea, Japan, and Taiwan – SNUTI Honor Society</div>
+                <div class="item-subtitle">Director</div>
+                <div class="item-meta">Mar 2025 – Mar 2026</div>
+                <p>Leading the development of a trilateral student exchange program in collaboration with Hokkaido University’s KODAMA Team as part of the KODAMA initiative. The program promotes cross-cultural dialogue and collaborative learning.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">TRAIL Forum – SNUTI TRAIL</div>
+                <div class="item-subtitle">Vice Director</div>
+                <div class="item-meta">Feb 2025 – July 2025</div>
+                <p>Project inspired by TED’s motto, “Ideas Worth Spreading”, aimed at creating a platform for exchanging ideas and academic knowledge by initially hosting lectures on diverse topics with participants from schools and the local community. Followed by discussion sessions where participants can share their thoughts freely, we hope to enhance open discussion and foster creative thinking.</p>
+                <p>Reference: 서울대 뉴스: 제1회 SNUTI TRAIL Forum, 수명 연장 기술과 웰다잉을 논하다</p>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>✨ Experience</h2>
+            
+            <div class="card">
+                <div class="item-title">Undergraduate Peer Tutoring Tutor in Chemistry</div>
+                <div class="item-subtitle">Seoul National University</div>
+                <div class="item-meta">September 2025 - Present</div>
+                <p>Guided peers as tutor in Chemistry for the class “Basic Chemistry 2”, part of the school peer tutoring program.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Undergraduate Internship Researcher</div>
+                <div class="item-subtitle">Artificial Intelligence & Biomedical Informatics Lab, Seoul National University</div>
+                <div class="item-meta">June 2025 - Present</div>
+                <p>Studied the fundamentals of Generative / Diffusion AI through paper reading and writing reviews. Building a foundation to advance further research in Molecular & Protein Engineering for application in the domains of energy, space, and biotechnology.</p>
+                <p>Lab Homepage: Artificial Intelligence & Biomedical Informatics Lab</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Undergraduate Teaching Assistant</div>
+                <div class="item-subtitle">SNU NICEM Center for Life & Environmental Science Education</div>
+                <div class="item-meta">Apr 2025 – Present</div>
+                <p>Supported biology and life science education for middle and high school students through outreach programs.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Student Mentor</div>
+                <div class="item-subtitle">SNU Mentoring, SNU Social Responsibility</div>
+                <div class="item-meta">July 2025</div>
+                <p>Participated as daily mentor at SNU Mentoring program for high school students from Korea. Directed by SNU Social Responsibility <br><a href="https://snusr.snu.ac.kr/en" target="_blank">https://snusr.snu.ac.kr/en</a></p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Participant</div>
+                <div class="item-subtitle">SNU Center for Entrepreneurship & Innovation X Start-up Networking and Accelerating Group Ideathon</div>
+                <div class="item-meta">June 2025</div>
+                <p>Led an ideation project under the theme: “Innovation in Legacy Industries”. Researched the complex clean tech ecosystem and identified reasons for slow, passive responses from small and medium-sized enterprise (SMEs’), responsible for 32% of industrial energy consumption (2022). Proposed a tailored B2B platform to support energy transition, addressing SMEs’ lack of resources and time to invest in energy transition amidst fierce industrial competition.</p>
+                <p>Reference: LinkedIn post on SNUSNAAC X SNU E&I Ideathon</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Undergraduate Peer Tutoring Tutor in Chemistry</div>
+                <div class="item-subtitle">School of Transdisciplinary Innovations Student Council, Seoul National University</div>
+                <div class="item-meta">March 2025 - July 2025</div>
+                <p>Guided peers as tutor in Chemistry for Peer Tutoring Program organized by the Department’s Student Council.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Evaluation Panel Member</div>
+                <div class="item-subtitle">SNU School of Transdisciplinary Innovations X College of Music X College of Art Joint Research on Arts Core Competency Curriculum</div>
+                <div class="item-meta">May 2025</div>
+                <p>Evaluated new education curriculum designed to foster core competencies in creativity and the arts for future curriculum of School of Transdisciplinary Innovations.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Student Researcher</div>
+                <div class="item-subtitle">KODAMA Children’s Innovation Summit by Hokkaido University</div>
+                <div class="item-meta">Mar 2025</div>
+                <p>Collaborated with Japanese and Taiwanese students on demographic and life-cycle issues, proposing new frameworks for future generation centered industries.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Panel Member</div>
+                <div class="item-subtitle">Seoul National University Institute for Future Strategy 3rd Next-Generation NEXT-WAVE Summit</div>
+                <div class="item-meta">Oct 2024 – Nov 2024</div>
+                <p>Participated in two workshops and intensive 2-day, 3-night session focused on increasing Korea’s fertility rate to 2.0. Developed and presented policy proposals addressing Korea’s demographic challenges, including systematic reforms in education, local organizations, legislations under the concept of “shared parent care”.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Team Leader</div>
+                <div class="item-subtitle">SNUTI to Silicon Valley Program</div>
+                <div class="item-meta">Apr 2024 – Jun 2024</div>
+                <p>Led an ideathon project under the theme: “How might we design a solution to democratize access to clean energy in underserved communities?” and final pitch.</p>
+            </div>
+        </section>
+
+        <section id="leadership">
+            <h2>💫 Leadership</h2>
+            <p>I’ve developed my leadership by building organizations and leading interdisciplinary teams across education, technology, social science, and culture. My leadership style emphasizes mutual respect, honest feedback, and shared growth. I aim to lead my organizations with a clear vision and consensus, fostering a culture that celebrates diversity and encourages creative thinking.</p>
+            
+            <div class="card">
+                <div class="item-title">1st Student President</div>
+                <div class="item-subtitle">SNU School of Transdisciplinary Innovations</div>
+                <div class="item-meta">June 2024 – March 2025</div>
+                <p>Laid the foundation for student governance in a newly established college, structured core operations, and represented students in academic forums.</p>
+                <p>Reference: <a href="https://snuti.snu.ac.kr/student-council/" target="_blank">https://snuti.snu.ac.kr/student-council/</a></p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Founding President</div>
+                <div class="item-subtitle">Student Honor Society at School of Transdisciplinary Innovations, Seoul National University</div>
+                <div class="item-meta">Dec 2024 – Present</div>
+                <p>Led the founding of Student Honor Society at SNUTI. Cultivated an actively engaging community of members with academic passion and inspiring mindsets. Fostered open communications and shared growth within a warm and welcoming academic community.</p>
+                <p>Reference: TI : um - Notion Homepage <br> LinkedIn: Student Honor Society at SNUTI - LinkedIn</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Founding President</div>
+                <div class="item-subtitle">TRAIL – Transnational Research Alliance for Innovative Learners</div>
+                <div class="item-meta">Oct 2024 – Present</div>
+                <p>Founded a student-led educational consultative organization for collaboration with the unique School of Transdisciplinary Innovations’ extracurricular program, SNUTI.ExP( ). Led various projects with the goal of fostering interdisciplinary thinking, knowledge sharing, and building a sustainable global network.</p>
+            </div>
+
+            <div class="card">
+                <div class="item-title">Founding President</div>
+                <div class="item-subtitle">SNU School of Transdisciplinary Innovations Soccer Club</div>
+                <div class="item-meta">Apr 2024 – Aug 2024</div>
+            </div>
+        </section>
+
+        <section id="awards">
+            <h2>🏅 Awards & Honors</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>SNUTI.ExP( ) Outstanding Student Award</strong>, School of Transdisciplinary Innovations, Seoul National University <br> <span class="item-meta">Awarded for highly contributing to the development of SNUTI.ExP( ) — extra curricular program at SNUTI — through active participation and leading various projects.</span></li>
+                    <li><strong>3rd Place, Carbon Data</strong>, Seoul National University Climate Tech Center | Aug 2025 <br> <span class="item-meta">Theme: Proposing Carbon Neutrality policy for Seoul using Seoul’s Carbon Emission data. Took 3rd place among 8 Graduate Students teams and 5 Undergraduate Students teams.</span></li>
+                    <li><strong>1st Place, Career Design Thinking PBL</strong>, SNU School of Transdisciplinary Innovations | Nov 2024 <br> <span class="item-meta">Designed and proposed improvements and new curricula for the School of Transdiscplinary Innovations to enhance students’ career development and personal fulfillment.</span></li>
+                    <li><strong>Seoul National University Faculty Council President’s Award Nominee</strong> of School of Transdisciplinary Innovations | Sep 2025</li>
+                    <li><strong>Gwanak Alumni Association Sponsored(Gyeolyeon) Scholarship</strong>, Seoul National University | Sep 2025 – Feb 2026</li>
+                    <li><strong>Gwanak Alumni Association Student Council Representative Scholarship</strong>, Seoul National University | Sep 2024 – Feb 2025</li>
+                    <li><strong>Hanjae Public Welfare Foundation University Student Scholarship</strong> | Mar 2024 – Present</li>
+                    <li><strong>Hanjae Public Welfare Foundation University Student Scholarship</strong> | Mar 2023 – Feb 2024</li>
+                </ul>
+            </div>
+        </section>
+
+        <div class="skills-grid">
+            <section id="languages">
+                <h2>🌏 Languages</h2>
+                <div class="card">
+                    <p>🇰🇷 <strong>Korean</strong> - Native or bilingual proficiency (ILR: 5, CEFR: C2)</p>
+                    <p>🇺🇸 <strong>English</strong> - Full professional proficiency (ILR: 4, CEFR: C1) <br> <span class="item-meta">New TEPS 535 (A+)</span></p>
+                    <p>🇫🇷 <strong>French</strong> - Professional working proficiency (ILR: 3, CEFR: B2) <br> <span class="item-meta">DELF B2 certification</span></p>
+                </div>
+            </section>
+
+            <section id="volunteering">
+                <h2>✨ Volunteering</h2>
+                <div class="card">
+                    <p><strong>Team Leader & Organizer</strong> <br> SNU School of Transdisciplinary Innovations Social Contribution Group “socieTI” <br> <span class="item-meta">Oct 2024 – Present</span></p>
+                    <p><strong>Member</strong> <br> SNU Global-Interculturing & Volunteering Club (G.I.V) <br> <span class="item-meta">Mar 2024 – Present</span></p>
+                    <p><strong>Student Mentor</strong> <br> SNU Mentoring, SNU Social Responsibility <br> <span class="item-meta">July 2025</span></p>
+                </div>
+            </section>
+        </div>
+
+        <section id="skills">
+            <h2>🔨 Skills</h2>
+            <div class="card skills-grid">
+                <div>
+                    <div class="item-title">Tools</div>
+                    <ul>
+                        <li>Figma</li>
+                        <li>Notion</li>
+                        <li>Overleaf</li>
+                        <li>Django</li>
+                        <li>Sketch</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="item-title">Programming Languages</div>
+                    <ul>
+                        <li>Python</li>
+                        <li>HTML</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="item-title">Platforms</div>
+                    <ul>
+                        <li>Github: <a href="https://github.com/Juneie24" target="_blank">https://github.com/Juneie24</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="organizations">
+            <h2>🏛️ Organizations</h2>
+            
+            <div class="card">
+                <h3 style="color: var(--secondary-color); margin-bottom: 15px;">Technical / Educational Experience</h3>
+                <p><strong>United Nations Students Association Republic of Korea, Seoul National University</strong> <br> Member · <span class="item-meta">September 2025 – February 2026</span></p>
+                <p><strong>Artificial Intelligence & Biomedical Informatics Lab, Seoul National University</strong> <br> Undergraduate Internship Researcher · <span class="item-meta">June 2025 – Present</span></p>
+                <p><strong>SNU NICEM Center for Life & Environmental Science Education</strong> <br> Undergraduate Teaching Assistant · <span class="item-meta">Apr 2025 – Present</span></p>
+                <p><strong>AURA (AI Understanding and Research Alliance) - Theory & AI Study Group</strong> <br> Vice director & Founding Member · <span class="item-meta">Apr 2025 – Present</span></p>
+                <p><strong>Transnational Research Alliance for Innovative Learners (TRAIL), SNU School of Transdisciplinary Innovations</strong> <br> Founding President · <span class="item-meta">Oct 2024 – Present</span></p>
+            </div>
+
+            <div class="card">
+                <h3 style="color: var(--secondary-color); margin-bottom: 15px;">Leadership & Extracurriculars</h3>
+                <p><strong>SNU School of Transdisciplinary Innovations Honor Society</strong> <br> Founding President · <span class="item-meta">Dec 2024 – Present</span></p>
+                <p><strong>SNU School of Transdisciplinary Innovations Student Council</strong> <br> Founding President · <span class="item-meta">Jun 2024 – Mar 2025</span></p>
+                <p><strong>SNU Student Council Executive Committee</strong> <br> Committee Member · <span class="item-meta">Dec 2024 – Mar 2025</span></p>
+                <p><strong>SNU Student Council College Presidents Committee</strong> <br> Committee Member · <span class="item-meta">Jun 2024 – Nov 2024</span></p>
+            </div>
+
+            <div class="card">
+                <h3 style="color: var(--secondary-color); margin-bottom: 15px;">Community Service & Scholarships</h3>
+                <p><strong>Social Contribution Group "socieTI", SNU School of Transdisciplinary Innovations</strong> <br> Founding Member · <span class="item-meta">Oct 2024 – Present</span></p>
+                <p><strong>SNU Global-Interculturing & Volunteering (G.I.V)</strong> <br> Volunteer Member · <span class="item-meta">Mar 2024 - Present</span></p>
+                <p><strong>Gwanak Alumni Association, Seoul National University</strong> <br> Scholar · <span class="item-meta">Sep 2024 – Feb 2025 & Sep 2025 – Feb 2026</span></p>
+                <p><strong>Hanjae Public Welfare Foundation</strong> <br> Scholar · <span class="item-meta">Mar 2023 – Present</span></p>
+            </div>
+
+            <div class="card">
+                <h3 style="color: var(--secondary-color); margin-bottom: 15px;">Creative & Athletic Activities</h3>
+                <p><strong>SNU Snowboard Club “SNURFER”</strong> <br> Member · <span class="item-meta">Sep 2025 – Feb 2026</span></p>
+                <p><strong>SNU School of Transdisciplinary Innovations Music Band "Pitch"</strong> <br> Keyboardist · <span class="item-meta">Sep 2024 – Feb 2026</span></p>
+                <p><strong>SNU Fencing Club</strong> <br> Member · <span class="item-meta">Sep 2024 – Feb 2026</span></p>
+                <p><strong>SNU School of Transdisciplinary Innovations Tennis Club "TINNIS"</strong> <br> Founding Member · <span class="item-meta">Apr 2024 - Apr 2026</span></p>
+                <p><strong>Seoul National University Philharmonic Orchestra (SNUPO)</strong> <br> Cellist · <span class="item-meta">Mar 2024 - Aug 2024</span></p>
+                <p><strong>SNU Archery Club</strong> <br> Member · <span class="item-meta">Sep 2024 – Feb 2025</span></p>
+                <p><strong>SNU Piano Club "SNUPia"</strong> <br> Member · <span class="item-meta">Apr 2024 - Aug 2024</span></p>
+                <p><strong>SNU School of Transdisciplinary Innovations Soccer Club "Cheomsak"</strong> <br> Founding President · <span class="item-meta">Apr 2024 - Aug 2024</span></p>
+                <br>
+                <p class="item-meta">References available upon request.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>📬 Contact</h2>
+            <div class="card" style="text-align: center;">
+                <p style="font-size: 1.1rem; margin-bottom: 20px;">Let's create something amazing together! Reach out to me at:</p>
+                <p><strong>Email:</strong> <a href="mailto:juneie24@snu.ac.kr">juneie24@snu.ac.kr</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/wonjun-jeon" target="_blank">https://www.linkedin.com/in/wonjun-jeon</a></p>
+                <p><strong>Instagram:</strong> <a href="https://www.instagram.com/juneie_24/" target="_blank">https://www.instagram.com/juneie_24/</a></p>
+                <p class="item-meta" style="margin-top: 15px;">[ juneie_24 - QR code ]</p>
+                
+                <h3 style="margin-top: 30px; color: var(--accent-color);">Thanks for stopping by my corner of the internet! 💫</h3>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
+```
